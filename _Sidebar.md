@@ -1,3 +1,3 @@
-Home
-How to Install
-How to Use
+### **Home**
+### **How to Install**
+### **How to Use**
