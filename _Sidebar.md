@@ -1,3 +1,3 @@
 ### **Home**
-### **How to Install**
-### **How to Use**
+### **How to Install TAF**
+### **How to Use TAF**
