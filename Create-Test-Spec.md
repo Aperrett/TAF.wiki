@@ -59,15 +59,15 @@ The aim with each function is to provide alternate methods of identifying an ele
 ## 3.5 Ruby sWeb Functions
  3.5.1 Check_Box
 
-Data Values
+**Data Values**
 
 1 value – the Check Box identifier
 
-ID methods
+**ID methods**
 
 ID, Name, Value, XPath, Text, Index, Class, Title, CSS, Method, Action, Href, Src
 
-Description
+**Description**
 
 This function checks that the specified check box exists on the page, if so Click it. A Pass will be returned if the box has been ‘clicked’; Fail will be returned otherwise. A ‘Success’ or ‘Failure message will be displayed as appropriate
 
@@ -75,15 +75,15 @@ This function checks that the specified check box exists on the page, if so Clic
 
 ### 3.5.2 Check_Box_Data
 
-Data Values
+**Data Values**
 
 2 values – the data field identifier and its expected value
 
-ID methods
+**ID methods**
 
 ID, Name, Value, XPath, Text, Index, Class, Title, CSS, Method, Action, Href, Src
 
-Description
+**Description**
 
 This function checks that specified data has been written in the specified data-entry field (if it exists on the page). If the data is written successfully, a Pass will be returned; a Fail will be returned otherwise. A ‘Success’ or ‘Failure message will be displayed as appropriate.
 
@@ -91,15 +91,15 @@ This function checks that specified data has been written in the specified data-
 
 ### 3.5.3 Check_Screen_Data
 
-Data Values
+**Data Values**
 
 1 value - the text to check for
 
-ID methods
+**ID methods**
 
 text
 
-Description
+**Description**
 
 This function checks that specified text exists on the displayed page. If the text exists, a Pass will be returned; a Fail will be returned otherwise. A ‘Success’ or ‘Failure message will be displayed as appropriate.
 
