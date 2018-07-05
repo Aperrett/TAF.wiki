@@ -1,17 +1,12 @@
 # 3.0 CREATING A TEST CASE SPECIFICATION
 ## 3.1 Introduction
-The Test Automation Framework has been designed to be driven by Test Specifications written in template spreadsheets, and should be a familiar format to most QA Engineers. As such, it should be easy and quick to get started with the Framework. However, if further assistance is required please refer to Andy Perrett.
+The Test Automation Framework has been designed to be driven by Test Specifications written in template spreadsheets, and should be a familiar format to most QA Engineers. As such, it should be easy and quick to get started with the Framework. However.
 
-In this section, we will look first at the format of the Test Specification spreadsheet, expand on the functionality available and then work through an example of how to use it to design an automated test of a web page (Demo to be done by Andy Perrett).
+In this section, we will look first at the format of the Test Specification spreadsheet, expand on the functionality available and then work through an example of how to use it to design an automated test of a web page.
 
 The Test Specification template has two sections: Header data and a table of Test Steps.
 
  
-
- 
-
-Figure 2: An example Test Specification
-
 ## 3.2 Header Information
 The Header data consists of:
 
