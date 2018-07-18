@@ -23,6 +23,7 @@ Additional drivers are required to use the Test Automation Framework with differ
 
 Chrome Driver: https://sites.google.com/a/chromium.org/chromedriver/downloads follow their install process for their application.
 Gecko Driver: https://github.com/mozilla/geckodriver/releases follow their install process for their application.
+* If on a Mac and you have Brew installed you can do the following command in terminal: "brew install geckodriver"
 
 ## 2.4 Docker Process
 #### 2.4.1 Docker install
