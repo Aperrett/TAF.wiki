@@ -26,7 +26,7 @@ The project was scoped as follows:
 
 * Create template spreadsheets to document test specifications and test suites
 * Write a basic suite of browser interactions in Ruby
-* Write functions to parse the CSV UTF-8 files and use the derived data to drive the Ruby program
+* Write functions to parse the Excel (xlsx) files and use the derived data to drive the Ruby program
 * Provide run-time logs to show progress and assist with debugging
 * Write functionality to create a directory structure for the testing output
 * Output test results to files at the test specification and test suite level
