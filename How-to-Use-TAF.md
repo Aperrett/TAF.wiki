@@ -2,9 +2,8 @@
 ## 5.1 Running the TAF in Ruby Native
 Having created the Test Specifications and defined the Test Suite you are now in a position to run the program to test if the specifications work.
 
-
-
-In the command line, navigate to your user workspace. From there type: taf <tests folder location> <browser>. This will execute the Test Framework with the selected Test Suite file.
+In the command line, navigate to your user workspace. From there type:
+`taf --tests <test folder> --browser <browser name>`
  
 
 The program should start running and print messages to the console window to show progress.
@@ -15,9 +14,9 @@ You should also see the browser page opening and web pages being displayed, hope
 ## 5.2 Running the TAF in Docker
 Having created the Test Specifications and defined the Test Suite you are now in a position to run the program to test if the specifications work.
 
-In the command line, navigate to your user workspace. From there type: 
+In the command line, navigate to your user workspace. From there type:
 
-docker run --rm -v "$(pwd)"/target:/app/Results:cached taf taf Tests/<folder location> firefox-headless This will execute the Test Framework with the selected Test Suite file and Environment Variables and will expose the test results to a target folder in you current folder.
+`docker run --rm -e URL="http://localhost:3002" -e USER_EMAIL="an-email@email.com" -e USER_PASS="123" -v "$(pwd)"/target:/app/Results:cached taf --tests <test folder> --browser firefox-headless`
 
 
 The program should start running and print messages to the console window to show progress.
