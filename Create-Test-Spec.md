@@ -10,6 +10,10 @@ To launch the the "TAF Create Test Spec" double click the following file:
 `create_test_spec.html`
 
 ![](https://user-images.githubusercontent.com/32389685/57616360-c64bf180-7575-11e9-8cb3-7781d40aa512.png)
+Figure 2: An example of an empty Test Specification from the create test spec tool
+
+![](![create_test_spec_filled](https://user-images.githubusercontent.com/32389685/57616562-5d18ae00-7576-11e9-9999-84af21586735.png))
+Figure 3: An example of a populated Test Specification from the create test spec tool
 
 ## 3.2 Header Information
 The Header data consists of:
