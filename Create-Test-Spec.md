@@ -9,7 +9,8 @@ The Test Specification template has two sections: Header data and a table of Tes
 To launch the the "TAF Create Test Spec" double click the following file: 
 `create_test_spec.html`
 
- 
+![](<img width="1671" alt="Screen Shot 2019-05-12 at 8 58 49 PM" src="https://user-images.githubusercontent.com/32389685/57616244-8be25480-7575-11e9-9c75-b4da2b4a863c.png">) 
+
 ## 3.2 Header Information
 The Header data consists of:
 
