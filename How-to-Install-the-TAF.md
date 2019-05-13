@@ -52,13 +52,3 @@ To build the TAF image for Docker then type:
 ## 2.5 Create Project Structure
 The project structure can simply be created within Windows / Mac in the user’s workspace. This will allow the framework to be run from the command line.
 
-## 2.6 CREATING A TEST CASE SPECIFICATION
-The Test Automation Framework has been designed to be driven by Test Specifications written in json file format, and should be a familiar format to most QA Engineers. As such, it should be easy and quick to get started with the Framework. However, if further assistance is required please refer to Andy Perrett.
-
-In this section, we will look first at the format of the Test Specification tool, expand on the functionality available and then work through an example of how to use it to design an automated test of a web page (Demo to be done by Andy Perrett).
-
-The Test Specification template has two sections: Header data and a table of Test Steps.
-
-To launch the the "TAF Create Test Spec" double click the following file: 
-`create_test_spec.html`
-
