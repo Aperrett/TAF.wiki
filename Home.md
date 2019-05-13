@@ -14,20 +14,20 @@ A Test Automation Framework will provide the following features:
 * Provides powerful automated functional testing capabilities without the need for coding experienced.
 * QA engineers can easily add bespoke functionality.
 * Easy to incorporate into an IDE or run standalone.
-* Test scripts defined in template spreadsheets that can be organised into test suites spreadsheets.
+* Test scripts defined in JSON file that can be organized into test folders.
 * Generate data files in a universal format that define the functions to run and the data values to input and test.
 * Standard function sets exist in the language of choice.
-* Test results are output to file for presentation.
+* Test results are output to console and to a junit report (.xml) for bamboo.
 * Can run in dockerized Environment.
 
 ## 1.4 Scope
 
 The project was scoped as follows:
 
-* Create template spreadsheets to document test specifications and test suites
+* Create Test Spec template designed in HTML to document test specifications (Test Steps)
 * Write a basic suite of browser interactions in Ruby
-* Write functions to parse the Excel (xlsx) files and use the derived data to drive the Ruby program
+* Write functions to parse the JSON files and use the derived data to drive the Ruby program
 * Provide run-time logs to show progress and assist with debugging
 * Write functionality to create a directory structure for the testing output
-* Output test results to files at the test specification and test suite level
+* Output test results to files at the test specification level
 * Build in the capability to capture screenshots for each test step, as defined by the tester
