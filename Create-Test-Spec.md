@@ -40,8 +40,3 @@ Skip_Test_Case - This is a flag to allow the user to specify if  they would like
 
 
 Note: Data fields underlined above are mandatory. The test specification will indicate the required values by highlighting the relevant cells green, when a Test_Step_Function is selected.
-
-## 3.4 Test Step Functions
-This section provides a brief description of each of the functions that can be used.
-
-The aim with each function is to provide alternate methods of identifying an element, so that regardless of how a web page has been designed the framework user can select a function and have some confidence that it will work. This is still in development and there are opportunities for others in the team to get involved and enhance the functionality.
