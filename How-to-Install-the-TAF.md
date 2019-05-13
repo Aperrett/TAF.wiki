@@ -3,6 +3,7 @@
 The Test Automation Framework can be worked upon within an Integrated Development Environment (IDE), such as Eclipse or IntelliJ IDEA, or using a text editor and it can be executed via command prompt (Windows)/Terminal (Mac or Linux).
 
 ![TAF_v03 (1)](https://user-images.githubusercontent.com/32389685/57616041-2e4e0800-7575-11e9-9d34-fc9f8c81c50f.png)
+Figure 1: Test Automation Framework components
 
 ## 2.2 TAF Source Code
 Checkout the TAF Source code from Github: https://github.com/Aperrett/TAF
